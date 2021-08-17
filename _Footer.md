@@ -1,1 +1,1 @@
-De robots zullen moeten leren wat liefde is jongens.... Helaas.
+De robots zullen moeten leren wat liefde is jongens.... Helaas. Anders word het een kutspel.
